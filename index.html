@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Helena Corpo & Beleza - Salão de beleza em Fortaleza especializado em cabelo, unhas e tratamentos de beleza. Agende já!">
+    <meta name="keywords" content="salão de beleza, cabelo, unhas, tratamento capilar, Fortaleza, beleza feminina">
+    <title>Helena - Corpo & Beleza</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#inicio" class="logo" id="logo-link">
+                <img src="./src/img/woman-hair.png" alt="Helena Beleza Logo" id="logo-img">
+                <span class="logo-text">Helena<em>Beleza</em></span>
+            </a>
+
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#inicio" class="nav-link active">Início</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                    <li><a href="#servicos" class="nav-link">Serviços</a></li>
+                    <li><a href="#produtos" class="nav-link">Produtos</a></li>
+                    <li><a href="#feedback" class="nav-link">Feedback</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="https://w.app/HelenaBeleza" target="_blank" class="btn-agendar-header" id="btn-agendar-header">
+                    Agende Já
+                </a>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+    <div class="mobile-nav" id="mobile-nav">
+        <ul>
+            <li><a href="#inicio" class="mobile-link">Início</a></li>
+            <li><a href="#sobre" class="mobile-link">Sobre</a></li>
+            <li><a href="#servicos" class="mobile-link">Serviços</a></li>
+            <li><a href="#produtos" class="mobile-link">Produtos</a></li>
+            <li><a href="#feedback" class="mobile-link">Feedback</a></li>
+            <li><a href="#contato" class="mobile-link">Contato</a></li>
+        </ul>
+        <div class="mobile-nav-socials">
+            <a href="https://www.instagram.com/Helenacabelo_e_corpo/" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://w.app/HelenaBeleza" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.youtube.com/@Helenacabeloecorpo6243" target="_blank" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+        </div>
+    </div>
+
+    <main>
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+            <div class="hero-container">
+                <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                    <span class="hero-badge">✨ Bem-vinda ao seu refúgio de beleza</span>
+                    <h1>Realce sua <em>beleza</em> natural com nossos cuidados</h1>
+                    <p>Cabelo, unhas e corpo — tudo em um salão magnífico, dedicado a entregar uma experiência incrível para você.</p>
+                    <div class="hero-buttons">
+                        <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-primary" id="btn-hero-agendar">
+                            <i class="bi bi-calendar-heart"></i> Agende Agora
+                        </a>
+                        <a href="#servicos" class="btn btn-outline" id="btn-hero-servicos">
+                            <i class="bi bi-arrow-down-circle"></i> Ver Serviços
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <strong>500+</strong>
+                            <span>Clientes Felizes</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <strong>5+</strong>
+                            <span>Anos de Experiência</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat">
+                            <strong>20+</strong>
+                            <span>Tratamentos</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="hero-img-wrapper">
+                        <img src="./src/img/wallpaper.png" alt="Mulher com cabelo bonito">
+                        <div class="hero-img-decoration"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-socials">
+                <div class="social-line"></div>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/Helenacabelo_e_corpo/" target="_blank" aria-label="Instagram" id="social-instagram">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a href="https://w.app/HelenaBeleza" target="_blank" aria-label="WhatsApp" id="social-whatsapp">
+                        <i class="bi bi-whatsapp"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@Helenacabeloecorpo6243" target="_blank" aria-label="YouTube" id="social-youtube">
+                        <i class="bi bi-youtube"></i>
+                    </a>
+                </div>
+                <div class="social-line social-line-short"></div>
+            </div>
+        </section>
+
+        <!-- ===== SOBRE NÓS ===== -->
+        <section class="sobre" id="sobre">
+            <div class="section-container">
+                <div class="sobre-image" data-aos="fade-right" data-aos-duration="800">
+                    <div class="sobre-img-wrapper">
+                        <img src="./src/img/wallpapers.png" alt="Tratamentos de beleza">
+                        <div class="sobre-img-accent"></div>
+                    </div>
+                </div>
+                <div class="sobre-content" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <span class="section-label">Sobre Nós</span>
+                    <h2>Deixe seu cabelo confortável e elegante, <em>combinando</em> com sua personalidade</h2>
+                    <p>
+                        No Helena Corpo & Beleza, acreditamos que cada mulher merece se sentir incrível.
+                        Com profissionais dedicados e produtos de alta qualidade, transformamos cada visita
+                        em uma experiência única de autocuidado e empoderamento.
+                    </p>
+                    <div class="sobre-features">
+                        <div class="feature">
+                            <i class="bi bi-heart-fill"></i>
+                            <span>Atendimento Personalizado</span>
+                        </div>
+                        <div class="feature">
+                            <i class="bi bi-star-fill"></i>
+                            <span>Produtos Premium</span>
+                        </div>
+                        <div class="feature">
+                            <i class="bi bi-award-fill"></i>
+                            <span>Profissionais Qualificados</span>
+                        </div>
+                    </div>
+                    <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-primary" id="btn-sobre-mais">
+                        Saber Mais <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SERVIÇOS ===== -->
+        <section class="servicos" id="servicos">
+            <div class="section-container servicos-wrapper">
+                <div class="section-header" data-aos="fade-up" data-aos-duration="600">
+                    <span class="section-label">Nossos Serviços</span>
+                    <h2>Uma experiência <em>incrível</em> para realçar sua beleza</h2>
+                </div>
+
+                <div class="servicos-destaque" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="servico-destaque-content">
+                        <div class="destaque-badge">⭐ Destaque</div>
+                        <h3>Tratamentos Deslumbrantes</h3>
+                        <p>
+                            Oferecemos tratamentos exclusivos que combinam técnicas modernas
+                            com produtos de alta performance para resultados surpreendentes.
+                            Cuide dos seus cabelos com quem entende de beleza.
+                        </p>
+                        <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-primary" id="btn-servico-agendar">
+                            <i class="bi bi-calendar-heart"></i> Agende Já
+                        </a>
+                    </div>
+                    <div class="servico-destaque-img">
+                        <img src="./src/img/woman.jpg" alt="Tratamento capilar">
+                    </div>
+                </div>
+
+                <div class="servicos-grid" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400">
+                    <div class="servico-card" id="servico-card-1">
+                        <div class="servico-card-icon">
+                            <i class="bi bi-scissors"></i>
+                        </div>
+                        <h4>Corte & Styling</h4>
+                        <p>Cortes modernos que valorizam seu rosto e personalidade, feitos por profissionais experientes.</p>
+                        <span class="servico-preco">A partir de R$ 89</span>
+                    </div>
+                    <div class="servico-card" id="servico-card-2">
+                        <div class="servico-card-icon">
+                            <i class="bi bi-droplet-half"></i>
+                        </div>
+                        <h4>Coloração</h4>
+                        <p>Mechas, luzes, balayage e coloração completa com produtos que protegem seus fios.</p>
+                        <span class="servico-preco">A partir de R$ 150</span>
+                    </div>
+                    <div class="servico-card" id="servico-card-3">
+                        <div class="servico-card-icon">
+                            <i class="bi bi-magic"></i>
+                        </div>
+                        <h4>Tratamento Capilar</h4>
+                        <p>Hidratação profunda, cauterização e reconstrução para cabelos saudáveis e brilhantes.</p>
+                        <span class="servico-preco">A partir de R$ 120</span>
+                    </div>
+                    <div class="servico-card" id="servico-card-4">
+                        <div class="servico-card-icon">
+                            <i class="bi bi-hand-index-thumb"></i>
+                        </div>
+                        <h4>Manicure & Pedicure</h4>
+                        <p>Unhas perfeitas com esmaltação em gel, nail art e cuidados completos para suas mãos e pés.</p>
+                        <span class="servico-preco">A partir de R$ 59</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRODUTOS ===== -->
+        <section class="produtos" id="produtos">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up" data-aos-duration="600">
+                    <span class="section-label">Melhores Produtos</span>
+                    <h2>Para os seus melhores <em>tratamentos</em></h2>
+                </div>
+
+                <div class="produtos-grid">
+                    <div class="produto-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="100" id="produto-card-1">
+                        <div class="produto-img">
+                            <img src="./src/img/produto.jpg" alt="Pomada Redutora">
+                            <div class="produto-badge">Mais Vendido</div>
+                        </div>
+                        <div class="produto-info">
+                            <h4>Pomada Redutora</h4>
+                            <p>Tratamento intensivo para redução de volume e frizz, com resultado duradouro.</p>
+                            <div class="produto-footer">
+                                <span class="produto-preco">R$ 199</span>
+                                <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-small" id="btn-comprar-1">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200" id="produto-card-2">
+                        <div class="produto-img">
+                            <img src="./src/img/produto.jpg" alt="Máscara Reconstrutora">
+                            <div class="produto-badge">Novidade</div>
+                        </div>
+                        <div class="produto-info">
+                            <h4>Máscara Reconstrutora</h4>
+                            <p>Reconstituição profunda dos fios danificados, devolvendo brilho e maciez ao cabelo.</p>
+                            <div class="produto-footer">
+                                <span class="produto-preco">R$ 249</span>
+                                <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-small" id="btn-comprar-2">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="produto-card" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300" id="produto-card-3">
+                        <div class="produto-img">
+                            <img src="./src/img/produto.jpg" alt="Óleo Reparador">
+                        </div>
+                        <div class="produto-info">
+                            <h4>Óleo Reparador</h4>
+                            <p>Finalizador que sela as cutículas capilares, proporcionando brilho e proteção térmica.</p>
+                            <div class="produto-footer">
+                                <span class="produto-preco">R$ 159</span>
+                                <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-small" id="btn-comprar-3">Comprar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FEEDBACK / DEPOIMENTOS ===== -->
+        <section class="feedback" id="feedback">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up" data-aos-duration="600">
+                    <span class="section-label">Depoimentos</span>
+                    <h2>Por que as pessoas nos <em>escolhem</em>?</h2>
+                </div>
+
+                <div class="feedback-slider" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="feedback-card" id="feedback-card">
+                        <div class="feedback-quote">
+                            <i class="bi bi-quote"></i>
+                        </div>
+                        <p class="feedback-texto" id="feedback-texto"></p>
+                        <div class="feedback-author">
+                            <div class="feedback-author-info">
+                                <h4 class="autor-nome" id="autor-nome"></h4>
+                                <span class="autor-local" id="autor-local"></span>
+                            </div>
+                            <div class="feedback-stars">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="feedback-controls">
+                        <button onclick="showPrevFeedback()" class="feedback-btn" id="btn-prev-feedback" aria-label="Depoimento anterior">
+                            <i class="bi bi-arrow-left"></i>
+                        </button>
+                        <div class="feedback-dots" id="feedback-dots"></div>
+                        <button onclick="showNextFeedback()" class="feedback-btn" id="btn-next-feedback" aria-label="Próximo depoimento">
+                            <i class="bi bi-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== INSTAGRAM ===== -->
+        <section class="instagram-section" id="instagram">
+            <div class="section-container">
+                <div class="section-header" data-aos="fade-up" data-aos-duration="600">
+                    <span class="section-label">Nos Siga</span>
+                    <h2>Acompanhe no <em>Instagram</em></h2>
+                    <a href="https://www.instagram.com/Helenacabelo_e_corpo/" target="_blank" class="instagram-handle" id="instagram-link">
+                        <i class="bi bi-instagram"></i> @Helenacabelo_e_corpo
+                    </a>
+                </div>
+                <div class="instagram-grid" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="insta-item">
+                        <img src="./src/img/woman.jpg" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="./src/img/produto.jpg" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="./src/img/wallpapers.png" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="insta-item">
+                        <img src="./src/img/woman.jpg" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="insta-item hide-mobile">
+                        <img src="./src/img/produto.jpg" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                    <div class="insta-item hide-mobile">
+                        <img src="./src/img/wallpapers.png" alt="Post Instagram">
+                        <div class="insta-overlay">
+                            <i class="bi bi-instagram"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contato">
+        <div class="footer-top">
+            <div class="footer-container">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="./src/img/woman-hair.png" alt="Logo Helena" id="footer-logo-img">
+                        <span>Helena<em>Beleza</em></span>
+                    </div>
+                    <p>Querendo sempre deixar você mais linda do que já é. Venha nos visitar!</p>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <span>(85) 4002-8922</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <span>contato@Helenabeleza.com</span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <a href="#inicio">Início</a>
+                    <a href="#sobre">Sobre Nós</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#produtos">Produtos</a>
+                    <a href="#feedback">Depoimentos</a>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Serviços</h4>
+                    <a href="#servicos">Corte & Styling</a>
+                    <a href="#servicos">Coloração</a>
+                    <a href="#servicos">Tratamento Capilar</a>
+                    <a href="#servicos">Manicure & Pedicure</a>
+                </div>
+
+                <div class="footer-social-col">
+                    <h4>Redes Sociais</h4>
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/Helenacabelo_e_corpo/" target="_blank" aria-label="Instagram" id="footer-instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://w.app/HelenaBeleza" target="_blank" aria-label="WhatsApp" id="footer-whatsapp">
+                            <i class="bi bi-whatsapp"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@Helenacabeloecorpo6243" target="_blank" aria-label="YouTube" id="footer-youtube">
+                            <i class="bi bi-youtube"></i>
+                        </a>
+                    </div>
+                    <a href="https://w.app/HelenaBeleza" target="_blank" class="btn btn-primary btn-footer" id="btn-footer-agendar">
+                        <i class="bi bi-whatsapp"></i> Agende pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 <a href="https://www.instagram.com/david_khauan12/" target="_blank" rel="noopener noreferrer">David Khauan</a>. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://w.app/HelenaBeleza" target="_blank" class="whatsapp-float" id="whatsapp-float" aria-label="Fale conosco pelo WhatsApp">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
